@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin:0%;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    
+     /* background: linear-gradient(135deg,#3b0a45,#7b0f36,#c31432); */
+     /* background: linear-gradient(135deg, #5A0F2E, #8B1E3F, #D16A86);/*
+      /   background: linear-gradient(135deg, #2B1E3F, #4A2A6A, #8E6CCF); */
+    background: linear-gradient(135deg, #6e1e4d, #c44569, #ff8fa3);
+;
+
+
+overflow:hidden;
+}
+#gift{
+    height: 25vh;
+    cursor: pointer;
+    transition:0.3s;
+    /* box-shadow: 0 0 40px rgba(255, 180, 210, 0.5); */
+}
+#gift:hover{
+    transform: scale(1.2);
+}
+p{
+
+        font-family: "Imperial Script", cursive;
+        font-weight: 800;
+         font-style: normal;
+         font-size: 2rem;
+         color: #fff1f5;
+    }
+#hug{
+    height: 45vh;
+}
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    background:#b80e4c;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+    padding: 1rem;
+    margin: 1rem;
+}
+button:hover{
+    color:rgb(151, 8, 65);
+    background:white;
+    transform: scale(1.1);
+}
+.heart{
+position:absolute;
+color:#ff4d6d;
+font-size:25px;
+animation:fall 4s linear forwards;
+}
+
+@keyframes fall{
+
+0%{
+transform:translateY(-10vh) rotate(0deg);
+opacity:1;
+}
+
+100%{
+transform:translateY(110vh) rotate(360deg);
+opacity:0;
+}
+
+}

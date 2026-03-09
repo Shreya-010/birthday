@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday</title>
+    <link rel="stylesheet" href="./gift.css">
+</head>
+<body>
+    <div id="heart-container"></div>
+    <img src="./giftBox.png" alt="gift-box" id="gift">
+    <img src="./virtualHug.gif" alt="hug" id="hug" style="display: none;">
+        <p id="msg">Click on the box to open it 💖🎁</p>
+        <button style="display: none;" id="backbtn">Go back to Cards🎀</button>
+
+        <script>
+            let gift = document.getElementById('gift');
+            let hug = document.getElementById('hug');
+            let message = document.getElementById('msg');
+            let backbtn = document.getElementById('backbtn');
+
+            gift.addEventListener('click', ()=>{
+                gift.style.display = "none";
+                hug.style.display = "block";
+                message.textContent = "Sending you virtual hug cutiepie💖🎀";
+                backbtn.style.display = 'block';
+                heartShower();
+            });
+
+            function heartShower(){
+                       for(let i=0;i<100;i++){
+                                
+                         let heart = document.createElement("div");
+                         heart.innerHTML = "💖";
+                         heart.classList.add("heart");
+                                         
+                         heart.style.left = Math.random()*100 + "vw";
+                         heart.style.fontSize = Math.random()*20 + 20 + "px";
+                         heart.style.animationDuration = Math.random()*3 + 3 + "s";
+                                         
+                         document.body.appendChild(heart);
+                                         
+                         setTimeout(()=>{
+                         heart.remove();
+                         },40000);
+
+                      }
+                }
+                backbtn.addEventListener('click', ()=>{
+                    window.location.href = '../index.html';
+                })
+        </script>
+</body>
+</html>

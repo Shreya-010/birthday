@@ -1,0 +1,86 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    width:100vw;
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+
+     /* background: radial-gradient(circle at 20% 20%, #ff4d6d33, transparent 40%),
+                radial-gradient(circle at 80% 80%, #ff8fab33, transparent 40%),
+                linear-gradient(160deg,#1a1a2e,#16213e,#0f3460); */
+background: linear-gradient(135deg, #2B1E3F, #4A2A6A, #8E6CCF);
+}
+
+p{
+    /* font-size:2.4rem;
+    font-weight:800;
+    /* color:#d63384; */
+    max-width:75%;  
+    line-height:1; 
+    margin:12px 0;
+     font-family: "Imperial Script", cursive;
+        font-weight: 800;
+         font-style: normal;
+         font-size: 2.4rem;
+         color:#ffffff;
+}
+
+#bite{
+    position:absolute;
+    top:40px;        
+    left:40px;       
+    width:220px;
+}
+
+#relax{
+    position:absolute;
+    bottom:40px;
+    left:40px;
+    width:240px;
+}
+
+#sitHead{
+    position:absolute;
+    bottom:40px;
+    right:40px;
+    width:240px;
+}
+
+@media (max-width:700px){
+    p{
+        font-size:1.5rem;
+    }
+
+    #bite{ width:130px; top:20px; left:20px; }
+    #relax{ width:150px; bottom:20px; left:20px; }
+    #sitHead{ width:150px; bottom:20px; right:20px; }
+}
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    background:#b80e4c;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+    padding: 1rem;     
+    width: 12rem;
+    margin-top: 1rem;
+}
+button:hover{
+    color:rgb(151, 8, 65);
+    background-color:white;
+    margin-top: 2rem;
+}
