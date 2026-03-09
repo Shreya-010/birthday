@@ -12,11 +12,11 @@ btn.addEventListener('mouseover', ()=>{
 });
 const yesBtn = document.getElementById('yes');
 yesBtn.addEventListener('click', ()=>{
-    const color = ["#ff4d4d", "#ffd24d", "#4dff88", "#4db8ff", "#e04dff"];
+    const colo = ["💖", "💕", "😘", "💝", "💖"];
             for(let i=0; i<200; i++){
                 const conf= document.createElement('div');
                 conf.className= "confetti";
-                conf.style.background = color[Math.floor(Math.random()*color.length)];
+                conf.innerText = colo[Math.floor(Math.random()*colo.length)];
                 const x = (Math.random()-0.5)*800+"px";
                 const y = (Math.random()-0.5)*600+"px";
 
@@ -28,6 +28,8 @@ yesBtn.addEventListener('click', ()=>{
                     conf.remove();
                 }, 3000);
                 }
-                window.location.href="happy.html";
+                setTimeout(()=>{
+                    window.location.href="happy.html";
+                }, 800);
             }
 );

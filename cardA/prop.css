@@ -58,3 +58,20 @@ button:hover{
         display: none;
     }
 }
+.confetti{
+    position:fixed;
+    top: 50%;
+    left: 50%;
+    opacity:0.9;
+    pointer-events:none;
+    animation: burst 1s ease-out forwards;
+}
+@keyframes burst{
+    0%{
+        transform: translate(-50%, -50%) scale(1);
+    }
+    100%{
+        transform: translate(var(--x), var(--y)) rotate(720deg);
+        opacity: 0;
+    }
+}
